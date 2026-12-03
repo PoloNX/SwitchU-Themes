@@ -16,48 +16,6 @@
       "updatedAt": "2026-09-12T13:52:38+02:00"
     },
     {
-      "id": "pinkleaves",
-      "name": "ACNH Leaves (Pink)",
-      "author": "pillOwOfort",
-      "version": "1.0.0",
-      "path": "themes/pinkleaves",
-      "manifest": "themes/pinkleaves/theme.json",
-      "cover": "themes/pinkleaves/media/screenshots/00.png",
-      "hasMusic": false,
-      "hasSounds": false,
-      "hasIcons": false,
-      "addedAt": "2026-06-24T00:02:14+02:00",
-      "updatedAt": "2026-06-24T00:02:14+02:00"
-    },
-    {
-      "id": "tealleaves",
-      "name": "ACNH Leaves (Teal)",
-      "author": "pillOwOfort",
-      "version": "1.0.0",
-      "path": "themes/tealleaves",
-      "manifest": "themes/tealleaves/theme.json",
-      "cover": "themes/tealleaves/media/screenshots/00.png",
-      "hasMusic": false,
-      "hasSounds": false,
-      "hasIcons": false,
-      "addedAt": "2026-06-21T11:56:26+02:00",
-      "updatedAt": "2026-06-21T11:56:26+02:00"
-    },
-    {
-      "id": "crossing",
-      "name": "Animal Crossing",
-      "author": "Junin",
-      "version": "1.0.0",
-      "path": "themes/crossing",
-      "manifest": "themes/crossing/theme.json",
-      "cover": "themes/crossing/media/screenshots/00.png",
-      "hasMusic": true,
-      "hasSounds": true,
-      "hasIcons": false,
-      "addedAt": "2026-06-19T16:34:46+02:00",
-      "updatedAt": "2026-06-19T19:39:52+02:00"
-    },
-    {
       "id": "aoab",
       "name": "Ascendance of a Bookworm",
       "author": "SaoriYuki",
@@ -156,6 +114,20 @@
       "updatedAt": "2026-06-19T19:26:49+02:00"
     },
     {
+      "id": "cammy-minimalist-variant",
+      "name": "cammy Minimalist Variant",
+      "author": "iiSU Team",
+      "version": "1.1.0",
+      "path": "themes/cammy-minimalist-variant",
+      "manifest": "themes/cammy-minimalist-variant/theme.json",
+      "cover": "themes/cammy-minimalist-variant/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": false,
+      "hasSounds": false,
+      "addedAt": "2026-11-27T23:56:35.000Z",
+      "updatedAt": "2026-11-27T23:56:35.000Z"
+    },
+    {
       "id": "ch4r1z4rd-th3m3",
       "name": "CH4R1Z4RD TH3M3",
       "author": "Darlin Collado",
@@ -168,6 +140,20 @@
       "hasIcons": false,
       "addedAt": "2026-06-22T08:56:11+02:00",
       "updatedAt": "2026-06-22T08:56:11+02:00"
+    },
+    {
+      "id": "crossing",
+      "name": "Animal Crossing",
+      "author": "Junin",
+      "version": "1.0.0",
+      "path": "themes/crossing",
+      "manifest": "themes/crossing/theme.json",
+      "cover": "themes/crossing/media/screenshots/00.png",
+      "hasMusic": true,
+      "hasSounds": true,
+      "hasIcons": false,
+      "addedAt": "2026-06-19T16:34:46+02:00",
+      "updatedAt": "2026-06-19T19:39:52+02:00"
     },
     {
       "id": "cubesque",
@@ -226,6 +212,20 @@
       "updatedAt": "2026-10-30T16:34:28+01:00"
     },
     {
+      "id": "gta-vi",
+      "name": "GTA VI",
+      "author": "m.cannaerts",
+      "version": "1.2.5",
+      "path": "themes/gta-vi",
+      "manifest": "themes/gta-vi/theme.json",
+      "cover": "themes/gta-vi/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": true,
+      "hasSounds": false,
+      "addedAt": "2026-12-03T15:14:55Z",
+      "updatedAt": "2026-12-03T15:14:55Z"
+    },
+    {
       "id": "hatsune-miku",
       "name": "Hatsune Miku",
       "author": "Five39s",
@@ -266,6 +266,34 @@
       "hasIcons": true,
       "addedAt": "2026-05-02T22:15:20+02:00",
       "updatedAt": "2026-10-30T12:22:30-04:00"
+    },
+    {
+      "id": "iisu-variant",
+      "name": "iiSU Variant",
+      "author": "iiSU Team",
+      "version": "1.1.2",
+      "path": "themes/iisu-variant",
+      "manifest": "themes/iisu-variant/theme.json",
+      "cover": "themes/iisu-variant/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": false,
+      "hasSounds": false,
+      "addedAt": "2026-11-27T23:56:35.000Z",
+      "updatedAt": "2026-11-27T23:56:35.000Z"
+    },
+    {
+      "id": "ivantill",
+      "name": "Ivantill",
+      "author": "remiin",
+      "version": "1.0.0",
+      "path": "themes/ivantill",
+      "manifest": "themes/ivantill/theme.json",
+      "cover": "themes/ivantill/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": true,
+      "hasSounds": false,
+      "addedAt": "2026-11-27T23:56:35.000Z",
+      "updatedAt": "2026-11-27T23:56:35.000Z"
     },
     {
       "id": "kasaneteto",
@@ -408,6 +436,20 @@
       "updatedAt": "2026-06-19T19:39:52+02:00"
     },
     {
+      "id": "pinkleaves",
+      "name": "ACNH Leaves (Pink)",
+      "author": "pillOwOfort",
+      "version": "1.0.0",
+      "path": "themes/pinkleaves",
+      "manifest": "themes/pinkleaves/theme.json",
+      "cover": "themes/pinkleaves/media/screenshots/00.png",
+      "hasMusic": false,
+      "hasSounds": false,
+      "hasIcons": false,
+      "addedAt": "2026-06-24T00:02:14+02:00",
+      "updatedAt": "2026-06-24T00:02:14+02:00"
+    },
+    {
       "id": "pku",
       "name": "PKU",
       "author": "Guilhon",
@@ -462,6 +504,34 @@
       "hasIcons": false,
       "addedAt": "2026-05-01T17:57:23+02:00",
       "updatedAt": "2026-06-19T19:26:49+02:00"
+    },
+    {
+      "id": "samurai-girl",
+      "name": "Samurai Girl",
+      "author": "priri",
+      "version": "1.0.0",
+      "path": "themes/samurai-girl",
+      "manifest": "themes/samurai-girl/theme.json",
+      "cover": "themes/samurai-girl/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": false,
+      "hasSounds": false,
+      "addedAt": "2026-12-03T15:14:55Z",
+      "updatedAt": "2026-12-03T15:14:55Z"
+    },
+    {
+      "id": "skydemon",
+      "name": "Skydemon",
+      "author": "moi",
+      "version": "1.0.0",
+      "path": "themes/skydemon",
+      "manifest": "themes/skydemon/theme.json",
+      "cover": "themes/skydemon/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": true,
+      "hasSounds": false,
+      "addedAt": "2026-12-03T15:14:55Z",
+      "updatedAt": "2026-12-03T15:14:55Z"
     },
     {
       "id": "slenditubbies-clasic",
@@ -562,18 +632,18 @@
       "updatedAt": "2026-06-19T19:39:52+02:00"
     },
     {
-      "id": "xbox360-nxe",
-      "name": "Switch 360",
-      "author": "daniel.sox",
-      "version": "1.1.0",
-      "path": "themes/xbox360-nxe",
-      "manifest": "themes/xbox360-nxe/theme.json",
-      "cover": "themes/xbox360-nxe/media/screenshots/00.png",
-      "hasMusic": true,
-      "hasSounds": true,
+      "id": "tealleaves",
+      "name": "ACNH Leaves (Teal)",
+      "author": "pillOwOfort",
+      "version": "1.0.0",
+      "path": "themes/tealleaves",
+      "manifest": "themes/tealleaves/theme.json",
+      "cover": "themes/tealleaves/media/screenshots/00.png",
+      "hasMusic": false,
+      "hasSounds": false,
       "hasIcons": false,
-      "addedAt": "2026-06-25T10:07:38+02:00",
-      "updatedAt": "2026-10-25T12:00:39+01:00"
+      "addedAt": "2026-06-21T11:56:26+02:00",
+      "updatedAt": "2026-06-21T11:56:26+02:00"
     },
     {
       "id": "twilight-princess",
@@ -646,6 +716,48 @@
       "updatedAt": "2026-11-15T12:51:35.265Z"
     },
     {
+      "id": "wii-u",
+      "name": "Wii U",
+      "author": "MoyIan",
+      "version": "1.0.0",
+      "path": "themes/wii-u",
+      "manifest": "themes/wii-u/theme.json",
+      "cover": "themes/wii-u/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": false,
+      "hasSounds": false,
+      "addedAt": "2026-11-27T23:56:35.000Z",
+      "updatedAt": "2026-11-27T23:56:35.000Z"
+    },
+    {
+      "id": "xbox360-nxe",
+      "name": "Switch 360",
+      "author": "daniel.sox",
+      "version": "1.1.0",
+      "path": "themes/xbox360-nxe",
+      "manifest": "themes/xbox360-nxe/theme.json",
+      "cover": "themes/xbox360-nxe/media/screenshots/00.png",
+      "hasMusic": true,
+      "hasSounds": true,
+      "hasIcons": false,
+      "addedAt": "2026-06-25T10:07:38+02:00",
+      "updatedAt": "2026-10-25T12:00:39+01:00"
+    },
+    {
+      "id": "yoshikaru",
+      "name": "Yoshikaru",
+      "author": "remiin",
+      "version": "1.0.0",
+      "path": "themes/yoshikaru",
+      "manifest": "themes/yoshikaru/theme.json",
+      "cover": "themes/yoshikaru/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": true,
+      "hasSounds": false,
+      "addedAt": "2026-11-15T02:47:01.000Z",
+      "updatedAt": "2026-11-15T02:47:01.000Z"
+    },
+    {
       "id": "zelda-botw-theme",
       "name": "Zelda BOTW theme",
       "author": "Adan",
@@ -686,79 +798,23 @@
       "hasSounds": false,
       "addedAt": "2026-11-23T04:30:49.006Z",
       "updatedAt": "2026-11-23T04:30:49.006Z"
-    },
-    {
-      "id": "iisu-variant",
-      "name": "iiSU Variant",
-      "author": "iiSU Team",
-      "version": "1.1.2",
-      "path": "themes/iisu-variant",
-      "manifest": "themes/iisu-variant/theme.json",
-      "cover": "themes/iisu-variant/media/screenshots/00.png",
-      "hasIcons": false,
-      "hasMusic": false,
-      "hasSounds": false,
-      "addedAt": "2026-11-27T23:56:35.000Z",
-      "updatedAt": "2026-11-27T23:56:35.000Z"
-    },
-    {
-      "id": "wii-u",
-      "name": "Wii U",
-      "author": "MoyIan",
-      "version": "1.0.0",
-      "path": "themes/wii-u",
-      "manifest": "themes/wii-u/theme.json",
-      "cover": "themes/wii-u/media/screenshots/00.png",
-      "hasIcons": false,
-      "hasMusic": false,
-      "hasSounds": false,
-      "addedAt": "2026-11-27T23:56:35.000Z",
-      "updatedAt": "2026-11-27T23:56:35.000Z"
-    },
-    {
-      "id": "ivantill",
-      "name": "Ivantill",
-      "author": "remiin",
-      "version": "1.0.0",
-      "path": "themes/ivantill",
-      "manifest": "themes/ivantill/theme.json",
-      "cover": "themes/ivantill/media/screenshots/00.png",
-      "hasIcons": false,
-      "hasMusic": true,
-      "hasSounds": false,
-      "addedAt": "2026-11-27T23:56:35.000Z",
-      "updatedAt": "2026-11-27T23:56:35.000Z"
-    },
-    {
-      "id": "cammy-minimalist-variant",
-      "name": "cammy Minimalist Variant",
-      "author": "iiSU Team",
-      "version": "1.1.0",
-      "path": "themes/cammy-minimalist-variant",
-      "manifest": "themes/cammy-minimalist-variant/theme.json",
-      "cover": "themes/cammy-minimalist-variant/media/screenshots/00.png",
-      "hasIcons": false,
-      "hasMusic": false,
-      "hasSounds": false,
-      "addedAt": "2026-11-27T23:56:35.000Z",
-      "updatedAt": "2026-11-27T23:56:35.000Z"
-    },
-    {
-      "id": "yoshikaru",
-      "name": "Yoshikaru",
-      "author": "remiin",
-      "version": "1.0.0",
-      "path": "themes/yoshikaru",
-      "manifest": "themes/yoshikaru/theme.json",
-      "cover": "themes/yoshikaru/media/screenshots/00.png",
-      "hasIcons": false,
-      "hasMusic": true,
-      "hasSounds": false,
-      "addedAt": "2026-11-15T02:47:01.000Z",
-      "updatedAt": "2026-11-15T02:47:01.000Z"
     }
   ],
   "icons": [
+    {
+      "id": "3ds",
+      "name": "3ds",
+      "author": "Community",
+      "version": "1.0.0",
+      "description": "Community icon pack submitted from SwitchU Themes Studio.",
+      "path": "icons/3ds",
+      "manifest": "icons/3ds/pack.json",
+      "cover": "icons/3ds/preview.png",
+      "builtin": false,
+      "colour": true,
+      "addedAt": "2026-11-14T03:45:53.889Z",
+      "updatedAt": "2026-11-14T03:45:53.889Z"
+    },
     {
       "id": "atmos",
       "name": "Atmos",
@@ -789,18 +845,18 @@
       "updatedAt": "2026-10-30T16:34:02+01:00"
     },
     {
-      "id": "3ds",
-      "name": "3ds",
-      "author": "Community",
+      "id": "delta",
+      "name": "Delta",
+      "author": "Deltazura",
       "version": "1.0.0",
-      "description": "Community icon pack submitted from SwitchU Themes Studio.",
-      "path": "icons/3ds",
-      "manifest": "icons/3ds/pack.json",
-      "cover": "icons/3ds/preview.png",
+      "description": "Icon pack by Deltazura.",
+      "path": "icons/delta",
+      "manifest": "icons/delta/pack.json",
+      "cover": "icons/delta/preview.png",
       "builtin": false,
       "colour": true,
-      "addedAt": "2026-11-14T03:45:53.889Z",
-      "updatedAt": "2026-11-14T03:45:53.889Z"
+      "addedAt": "2026-12-03T15:14:55Z",
+      "updatedAt": "2026-12-03T15:14:55Z"
     },
     {
       "id": "hallows-eve",

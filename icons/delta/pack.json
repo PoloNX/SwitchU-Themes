@@ -1,0 +1,19 @@
+{
+  "id": "delta",
+  "name": "Delta",
+  "author": "Deltazura",
+  "version": "1.0.0",
+  "description": "Icon pack by Deltazura.",
+  "colour": true,
+  "builtin": false,
+  "preview": "preview.png",
+  "glyphs": [
+    "album.png",
+    "mii_editor.png",
+    "settings.png",
+    "controller.png",
+    "power.png",
+    "themes.png",
+    "preview.png"
+  ]
+}
