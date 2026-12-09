@@ -74,7 +74,7 @@
     {
       "id": "botw-forest",
       "name": "BOTW Forest",
-      "author": "CalÃ¸htk",
+      "author": "CalÃÂ¸htk",
       "version": "0.5",
       "path": "themes/botw-forest",
       "manifest": "themes/botw-forest/theme.json",
@@ -802,20 +802,6 @@
   ],
   "icons": [
     {
-      "id": "3ds",
-      "name": "3ds",
-      "author": "Community",
-      "version": "1.0.0",
-      "description": "Community icon pack submitted from SwitchU Themes Studio.",
-      "path": "icons/3ds",
-      "manifest": "icons/3ds/pack.json",
-      "cover": "icons/3ds/preview.png",
-      "builtin": false,
-      "colour": true,
-      "addedAt": "2026-11-14T03:45:53.889Z",
-      "updatedAt": "2026-11-14T03:45:53.889Z"
-    },
-    {
       "id": "atmos",
       "name": "Atmos",
       "author": "bshurikan",
@@ -843,6 +829,34 @@
       "description": "The stock coloured SwitchU glyphs.",
       "addedAt": "2026-10-24T22:15:31+02:00",
       "updatedAt": "2026-10-30T16:34:02+01:00"
+    },
+    {
+      "id": "3ds",
+      "name": "3ds",
+      "author": "Community",
+      "version": "1.0.0",
+      "description": "Community icon pack submitted from SwitchU Themes Studio.",
+      "path": "icons/3ds",
+      "manifest": "icons/3ds/pack.json",
+      "cover": "icons/3ds/preview.png",
+      "builtin": false,
+      "colour": true,
+      "addedAt": "2026-11-14T03:45:53.889Z",
+      "updatedAt": "2026-11-14T03:45:53.889Z"
+    },
+    {
+      "id": "3dsfix",
+      "name": "3DS Fixed",
+      "author": "Community",
+      "version": "1.0.0",
+      "description": "Community icon pack submitted from SwitchU Themes Studio.",
+      "path": "icons/3dsfix",
+      "manifest": "icons/3dsfix/pack.json",
+      "cover": "icons/3dsfix/preview.png",
+      "builtin": false,
+      "colour": true,
+      "addedAt": "2026-12-09T19:37:15.676Z",
+      "updatedAt": "2026-12-09T19:37:15.676Z"
     },
     {
       "id": "delta",
@@ -882,7 +896,7 @@
       "cover": "icons/iisu/preview.png",
       "builtin": false,
       "colour": true,
-      "description": "Sidebar glyphs for the iiSU theme. Partial pack â missing glyphs (album, settings, power, â¦) fall back to Default.",
+      "description": "Sidebar glyphs for the iiSU theme. Partial pack Ã¢ÂÂ missing glyphs (album, settings, power, Ã¢ÂÂ¦) fall back to Default.",
       "theme": "iisu",
       "addedAt": "2026-10-24T22:15:31+02:00",
       "updatedAt": "2026-11-09T12:28:41-05:00"
