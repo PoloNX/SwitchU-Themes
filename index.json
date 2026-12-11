@@ -16,6 +16,48 @@
       "updatedAt": "2026-09-12T13:52:38+02:00"
     },
     {
+      "id": "pinkleaves",
+      "name": "ACNH Leaves (Pink)",
+      "author": "pillOwOfort",
+      "version": "1.0.0",
+      "path": "themes/pinkleaves",
+      "manifest": "themes/pinkleaves/theme.json",
+      "cover": "themes/pinkleaves/media/screenshots/00.png",
+      "hasMusic": false,
+      "hasSounds": false,
+      "hasIcons": false,
+      "addedAt": "2026-06-24T00:02:14+02:00",
+      "updatedAt": "2026-06-24T00:02:14+02:00"
+    },
+    {
+      "id": "tealleaves",
+      "name": "ACNH Leaves (Teal)",
+      "author": "pillOwOfort",
+      "version": "1.0.0",
+      "path": "themes/tealleaves",
+      "manifest": "themes/tealleaves/theme.json",
+      "cover": "themes/tealleaves/media/screenshots/00.png",
+      "hasMusic": false,
+      "hasSounds": false,
+      "hasIcons": false,
+      "addedAt": "2026-06-21T11:56:26+02:00",
+      "updatedAt": "2026-06-21T11:56:26+02:00"
+    },
+    {
+      "id": "crossing",
+      "name": "Animal Crossing",
+      "author": "Junin",
+      "version": "1.0.0",
+      "path": "themes/crossing",
+      "manifest": "themes/crossing/theme.json",
+      "cover": "themes/crossing/media/screenshots/00.png",
+      "hasMusic": true,
+      "hasSounds": true,
+      "hasIcons": false,
+      "addedAt": "2026-06-19T16:34:46+02:00",
+      "updatedAt": "2026-06-19T19:39:52+02:00"
+    },
+    {
       "id": "aoab",
       "name": "Ascendance of a Bookworm",
       "author": "SaoriYuki",
@@ -74,7 +116,7 @@
     {
       "id": "botw-forest",
       "name": "BOTW Forest",
-      "author": "CalÃ¸htk",
+      "author": "CalÃÂ¸htk",
       "version": "0.5",
       "path": "themes/botw-forest",
       "manifest": "themes/botw-forest/theme.json",
@@ -140,20 +182,6 @@
       "hasIcons": false,
       "addedAt": "2026-06-22T08:56:11+02:00",
       "updatedAt": "2026-06-22T08:56:11+02:00"
-    },
-    {
-      "id": "crossing",
-      "name": "Animal Crossing",
-      "author": "Junin",
-      "version": "1.0.0",
-      "path": "themes/crossing",
-      "manifest": "themes/crossing/theme.json",
-      "cover": "themes/crossing/media/screenshots/00.png",
-      "hasMusic": true,
-      "hasSounds": true,
-      "hasIcons": false,
-      "addedAt": "2026-06-19T16:34:46+02:00",
-      "updatedAt": "2026-06-19T19:39:52+02:00"
     },
     {
       "id": "cubesque",
@@ -436,20 +464,6 @@
       "updatedAt": "2026-06-19T19:39:52+02:00"
     },
     {
-      "id": "pinkleaves",
-      "name": "ACNH Leaves (Pink)",
-      "author": "pillOwOfort",
-      "version": "1.0.0",
-      "path": "themes/pinkleaves",
-      "manifest": "themes/pinkleaves/theme.json",
-      "cover": "themes/pinkleaves/media/screenshots/00.png",
-      "hasMusic": false,
-      "hasSounds": false,
-      "hasIcons": false,
-      "addedAt": "2026-06-24T00:02:14+02:00",
-      "updatedAt": "2026-06-24T00:02:14+02:00"
-    },
-    {
       "id": "pku",
       "name": "PKU",
       "author": "Guilhon",
@@ -604,6 +618,20 @@
       "updatedAt": "2026-07-15T16:10:46+02:00"
     },
     {
+      "id": "sunna-theme",
+      "name": "Sunna theme",
+      "author": "Chuchu",
+      "version": "1.0.0",
+      "path": "themes/sunna-theme",
+      "manifest": "themes/sunna-theme/theme.json",
+      "cover": "themes/sunna-theme/media/screenshots/00.png",
+      "hasIcons": false,
+      "hasMusic": true,
+      "hasSounds": false,
+      "addedAt": "2026-12-11T13:48:05.364Z",
+      "updatedAt": "2026-12-11T13:48:05.364Z"
+    },
+    {
       "id": "sunset",
       "name": "Sunset",
       "author": "PoloNX",
@@ -632,18 +660,18 @@
       "updatedAt": "2026-06-19T19:39:52+02:00"
     },
     {
-      "id": "tealleaves",
-      "name": "ACNH Leaves (Teal)",
-      "author": "pillOwOfort",
-      "version": "1.0.0",
-      "path": "themes/tealleaves",
-      "manifest": "themes/tealleaves/theme.json",
-      "cover": "themes/tealleaves/media/screenshots/00.png",
-      "hasMusic": false,
-      "hasSounds": false,
+      "id": "xbox360-nxe",
+      "name": "Switch 360",
+      "author": "daniel.sox",
+      "version": "1.1.0",
+      "path": "themes/xbox360-nxe",
+      "manifest": "themes/xbox360-nxe/theme.json",
+      "cover": "themes/xbox360-nxe/media/screenshots/00.png",
+      "hasMusic": true,
+      "hasSounds": true,
       "hasIcons": false,
-      "addedAt": "2026-06-21T11:56:26+02:00",
-      "updatedAt": "2026-06-21T11:56:26+02:00"
+      "addedAt": "2026-06-25T10:07:38+02:00",
+      "updatedAt": "2026-10-25T12:00:39+01:00"
     },
     {
       "id": "twilight-princess",
@@ -728,20 +756,6 @@
       "hasSounds": false,
       "addedAt": "2026-11-27T23:56:35.000Z",
       "updatedAt": "2026-11-27T23:56:35.000Z"
-    },
-    {
-      "id": "xbox360-nxe",
-      "name": "Switch 360",
-      "author": "daniel.sox",
-      "version": "1.1.0",
-      "path": "themes/xbox360-nxe",
-      "manifest": "themes/xbox360-nxe/theme.json",
-      "cover": "themes/xbox360-nxe/media/screenshots/00.png",
-      "hasMusic": true,
-      "hasSounds": true,
-      "hasIcons": false,
-      "addedAt": "2026-06-25T10:07:38+02:00",
-      "updatedAt": "2026-10-25T12:00:39+01:00"
     },
     {
       "id": "yoshikaru",
@@ -882,7 +896,7 @@
       "cover": "icons/iisu/preview.png",
       "builtin": false,
       "colour": true,
-      "description": "Sidebar glyphs for the iiSU theme. Partial pack â missing glyphs (album, settings, power, â¦) fall back to Default.",
+      "description": "Sidebar glyphs for the iiSU theme. Partial pack Ã¢ÂÂ missing glyphs (album, settings, power, Ã¢ÂÂ¦) fall back to Default.",
       "theme": "iisu",
       "addedAt": "2026-10-24T22:15:31+02:00",
       "updatedAt": "2026-11-09T12:28:41-05:00"
