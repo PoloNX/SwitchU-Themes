@@ -1,0 +1,81 @@
+{
+  "id": "sunna-theme",
+  "name": "Sunna theme",
+  "author": "Chuchu",
+  "version": "1.0.0",
+  "preview": {
+    "screenshots": [
+      "media/screenshots/00.png"
+    ]
+  },
+  "theme": {
+    "mode": "dark",
+    "colors": {
+      "cursor": [
+        0.1550387596899225,
+        0.1740890688259109,
+        0.5156862745098039
+      ],
+      "accent": [
+        0.1217948717948718,
+        0.11607142857142867,
+        0.5607843137254902
+      ],
+      "background": [
+        0.5396825396825398,
+        0.16535433070866143,
+        0.24901960784313726
+      ],
+      "backgroundAccent": [
+        0.56,
+        0.55,
+        0.14
+      ],
+      "shapes": [
+        0.15277777777777785,
+        0.272727272727273,
+        0.9137254901960784
+      ]
+    },
+    "background": {
+      "layout": "floating",
+      "shape": "circle",
+      "symmetry": "none",
+      "count": 10,
+      "fixedOrientation": true,
+      "orientation": 0,
+      "roundness": 0.18,
+      "grid": {
+        "columns": 16,
+        "rows": 9,
+        "spacing": [
+          74,
+          74
+        ]
+      },
+      "size": [
+        7,
+        12
+      ],
+      "speed": [
+        0,
+        0
+      ],
+      "wobble": 8,
+      "rotationSpeed": 0.04,
+      "opacity": 0.19,
+      "image": {
+        "path": "media/backgrounds/839.png",
+        "opacity": 1,
+        "fit": "cover"
+      }
+    }
+  },
+  "audio": {
+    "preset": "bundled",
+    "bundled": true,
+    "music": [
+      "sounds/music/Turn-Heartbeats-Into-Tempo---Sān-Z.mp3"
+    ]
+  }
+}
