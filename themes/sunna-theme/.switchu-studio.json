@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "branchName": "theme-studio/sunna-theme-1796996868351",
+  "draftSnapshot": {
+    "proposalMode": "create",
+    "id": "sunna-theme",
+    "name": "Sunna theme",
+    "author": "Chuchu",
+    "version": "1.0.0",
+    "summary": "Imported Sunna theme",
+    "notes": "",
+    "contributor": "maxivaldebenito5677-star",
+    "mode": "dark",
+    "colors": {
+      "cursor": {
+        "h": 0.1550387596899225,
+        "s": 0.1740890688259109,
+        "l": 0.5156862745098039
+      },
+      "accent": {
+        "h": 0.1217948717948718,
+        "s": 0.11607142857142867,
+        "l": 0.5607843137254902
+      },
+      "background": {
+        "h": 0.5396825396825398,
+        "s": 0.16535433070866143,
+        "l": 0.24901960784313726
+      },
+      "backgroundAccent": {
+        "h": 0.56,
+        "s": 0.55,
+        "l": 0.14
+      },
+      "shapes": {
+        "h": 0.15277777777777785,
+        "s": 0.272727272727273,
+        "l": 0.9137254901960784
+      }
+    },
+    "background": {
+      "layout": "floating",
+      "shape": "circle",
+      "symmetry": "none",
+      "count": 10,
+      "fixedOrientation": true,
+      "orientation": 0,
+      "roundness": 0.18,
+      "columns": 16,
+      "rows": 9,
+      "spacingX": 74,
+      "spacingY": 74,
+      "sizeMin": 7,
+      "sizeMax": 12,
+      "speedMin": 0,
+      "speedMax": 0,
+      "wobble": 8,
+      "rotationSpeed": 0.04,
+      "opacity": 0.19,
+      "imageOpacity": 1,
+      "imageFit": "cover",
+      "image": {
+        "name": "839.png",
+        "relativePath": "media/backgrounds/839.png"
+      }
+    },
+    "fonts": {},
+    "iconSource": "none",
+    "iconGlyphs": [],
+    "audio": {
+      "bundled": true,
+      "music": {
+        "name": "Turn-Heartbeats-Into-Tempo---Sān-Z.mp3",
+        "relativePath": "sounds/music/Turn-Heartbeats-Into-Tempo---Sān-Z.mp3"
+      },
+      "sfx": {}
+    }
+  },
+  "authorLogin": "maxivaldebenito5677-star"
+}
