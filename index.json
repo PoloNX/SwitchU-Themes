@@ -604,6 +604,20 @@
       "updatedAt": "2026-07-15T16:10:46+02:00"
     },
     {
+      "id": "sunna-theme",
+      "name": "Sunna",
+      "author": "Chuchu",
+      "version": "1.0.0",
+      "path": "themes/sunna-theme",
+      "manifest": "themes/sunna-theme/theme.json",
+      "cover": "themes/sunna-theme/media/screenshots/00.png",
+      "hasMusic": true,
+      "hasSounds": false,
+      "hasIcons": false,
+      "addedAt": "2026-12-21T20:16:09.622Z",
+      "updatedAt": "2026-12-21T20:16:09.622Z"
+    },
+    {
       "id": "sunset",
       "name": "Sunset",
       "author": "PoloNX",
@@ -803,9 +817,9 @@
   "icons": [
     {
       "id": "3ds",
-      "name": "3ds",
+      "name": "3DS",
       "author": "Community",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Community icon pack submitted from SwitchU Themes Studio.",
       "path": "icons/3ds",
       "manifest": "icons/3ds/pack.json",
@@ -813,7 +827,7 @@
       "builtin": false,
       "colour": true,
       "addedAt": "2026-11-14T03:45:53.889Z",
-      "updatedAt": "2026-11-14T03:45:53.889Z"
+      "updatedAt": "2026-12-21T20:16:09.622Z"
     },
     {
       "id": "atmos",
