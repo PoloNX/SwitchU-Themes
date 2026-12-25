@@ -1,0 +1,111 @@
+{
+  "id": "famiconswitch",
+  "name": "FamiconSwitch",
+  "author": "Yenovlis",
+  "version": "1.0.0",
+  "description": "Dark theme inspired by the classic 16-bit Super Famicom: warm console grays with the four colored ABXY buttons. Background combines the four-color logo motif with a translucent photo of the original controller; icons, chiptune BGM and menu sounds were made from scratch for this theme.",
+  "preview": {
+    "screenshots": [
+      "media/screenshots/00.png"
+    ]
+  },
+  "theme": {
+    "mode": "dark",
+    "colors": {
+      "cursor": [
+        0.6111,
+        0.6,
+        0.598
+      ],
+      "accent": [
+        0.011,
+        0.7281,
+        0.5529
+      ],
+      "background": [
+        0.6667,
+        0.0617,
+        0.1588
+      ],
+      "backgroundAccent": [
+        0.6667,
+        0.0569,
+        0.2412
+      ],
+      "shapes": [
+        0.6667,
+        0.0503,
+        0.351
+      ]
+    },
+    "background": {
+      "image": {
+        "path": "media/backgrounds/background.jpg",
+        "opacity": 1.0,
+        "fit": "cover"
+      },
+      "portraitImage": {
+        "path": "media/backgrounds/portrait.jpg",
+        "opacity": 1.0,
+        "fit": "cover"
+      },
+      "layout": "floating",
+      "shape": "mixed",
+      "count": 36,
+      "size": [
+        8,
+        8
+      ],
+      "speed": [
+        0,
+        0.3
+      ],
+      "wobble": 4,
+      "opacity": 0.18,
+      "grid": {
+        "spacing": [
+          64,
+          64
+        ]
+      }
+    },
+    "icons": {
+      "path": "assets/icons",
+      "files": [
+        "assets/icons/album.png",
+        "assets/icons/mii_editor.png",
+        "assets/icons/settings.png",
+        "assets/icons/controller.png",
+        "assets/icons/themes.png",
+        "assets/icons/power.png",
+        "assets/icons/gamecard.png",
+        "assets/icons/change_view.png"
+      ]
+    },
+    "fonts": {
+      "regular": "fonts/regular.ttf",
+      "small": "fonts/regular.ttf"
+    }
+  },
+  "audio": {
+    "preset": "bundled",
+    "bundled": true,
+    "music": [
+      "sounds/music/bgm.mp3"
+    ],
+    "sfx": {
+      "activation": "sounds/sfx/activation.wav",
+      "confirm": "sounds/sfx/confirm.wav",
+      "show_modal": "sounds/sfx/show_modal.wav",
+      "hide_modal": "sounds/sfx/hide_modal.wav",
+      "navigation": "sounds/sfx/navigation.wav",
+      "launch_game": "sounds/sfx/launch_game.wav",
+      "slider_up": "sounds/sfx/slider_up.wav",
+      "slider_down": "sounds/sfx/slider_down.wav",
+      "toggle_on": "sounds/sfx/toggle_on.wav",
+      "toggle_off": "sounds/sfx/toggle_off.wav",
+      "tab_transition": "sounds/sfx/tab_transition.wav",
+      "volume": "sounds/sfx/volume.wav"
+    }
+  }
+}
