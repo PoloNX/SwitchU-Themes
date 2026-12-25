@@ -1,0 +1,21 @@
+{
+  "id": "superfamicon-icons",
+  "name": "Super Famicon Icons",
+  "author": "yenovlis",
+  "version": "1.0.0",
+  "description": "Community icon pack submitted from SwitchU Themes Studio.",
+  "colour": true,
+  "builtin": false,
+  "preview": "preview.png",
+  "glyphs": [
+    "album.png",
+    "mii_editor.png",
+    "settings.png",
+    "controller.png",
+    "power.png",
+    "themes.png",
+    "gamecard.png",
+    "change_view.png",
+    "preview.png"
+  ]
+}
