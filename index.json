@@ -183,8 +183,7 @@
       "addedAt": "2026-08-25T18:30:33+02:00",
       "updatedAt": "2026-08-25T18:30:33+02:00"
     },
-    {
-      "id": "forest",
+    {"id": "famiconswitch-light", "name": "FamiconSwitch (Light)", "author": "Yenovlis", "version": "1.0.0", "path": "themes/famiconswitch-light", "manifest": "themes/famiconswitch-light/theme.json", "cover": "themes/famiconswitch-light/media/screenshots/00.png", "hasMusic": true, "hasSounds": true, "hasIcons": true, "addedAt": "2026-12-25T20:05:00-03:00", "updatedAt": "2026-12-25T20:05:00-03:00"}, { "id": "forest",
       "name": "Forest",
       "author": "PoloNX",
       "version": "1.2.0",
