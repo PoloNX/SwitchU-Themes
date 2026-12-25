@@ -183,8 +183,7 @@
       "addedAt": "2026-08-25T18:30:33+02:00",
       "updatedAt": "2026-08-25T18:30:33+02:00"
     },
-    {
-      "id": "forest",
+    {       "id": "famiconswitch",       "name": "FamiconSwitch",       "author": "Yenovlis",       "version": "1.0.0",       "path": "themes/famiconswitch",       "manifest": "themes/famiconswitch/theme.json",       "cover": "themes/famiconswitch/media/screenshots/00.png",       "hasMusic": true,       "hasSounds": true,       "hasIcons": true,       "addedAt": "2026-12-25T19:45:00-03:00",       "updatedAt": "2026-12-25T19:45:00-03:00"     },     {       "id": "forest",
       "name": "Forest",
       "author": "PoloNX",
       "version": "1.2.0",
