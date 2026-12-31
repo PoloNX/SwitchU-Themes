@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "branchName": "theme-studio/sakura-dark-1798755923655",
+  "draftSnapshot": {
+    "proposalMode": "create",
+    "id": "sakura-dark",
+    "name": "Sakura Dark",
+    "author": "Claude",
+    "version": "1.0.0",
+    "summary": "Add a new SwitchU theme",
+    "notes": "",
+    "contributor": "justinsprecco",
+    "mode": "dark",
+    "colors": {
+      "cursor": {
+        "h": 0.9460784313725491,
+        "s": 0.8360655737704921,
+        "l": 0.7607843137254902
+      },
+      "accent": {
+        "h": 0.12550200803212852,
+        "s": 0.8645833333333333,
+        "l": 0.6235294117647059
+      },
+      "background": {
+        "h": 0.9166666666666666,
+        "s": 0.13157894736842102,
+        "l": 0.14901960784313728
+      },
+      "backgroundAccent": {
+        "h": 0.9222222222222222,
+        "s": 0.14018691588785048,
+        "l": 0.20980392156862746
+      },
+      "shapes": {
+        "h": 0.9375,
+        "s": 0.24489795918367346,
+        "l": 0.3843137254901961
+      }
+    },
+    "background": {
+      "layout": "floating",
+      "shape": "circle",
+      "symmetry": "none",
+      "count": 64,
+      "fixedOrientation": true,
+      "orientation": 0,
+      "roundness": 0.18,
+      "columns": 16,
+      "rows": 9,
+      "spacingX": 74,
+      "spacingY": 74,
+      "sizeMin": 7,
+      "sizeMax": 12,
+      "speedMin": 0,
+      "speedMax": 0,
+      "wobble": 8,
+      "rotationSpeed": 0.04,
+      "opacity": 0.82,
+      "imageOpacity": 0.24,
+      "imageFit": "cover"
+    },
+    "fonts": {},
+    "iconSource": "none",
+    "iconGlyphs": [],
+    "audio": {
+      "bundled": false,
+      "sfx": {}
+    }
+  },
+  "authorLogin": "justinsprecco"
+}
