@@ -1,0 +1,73 @@
+{
+  "id": "sakura-light",
+  "name": "Sakura Light",
+  "author": "Claude",
+  "version": "1.0.0",
+  "preview": {
+    "screenshots": [
+      "media/screenshots/00.png"
+    ]
+  },
+  "theme": {
+    "mode": "light",
+    "colors": {
+      "cursor": [
+        0.9462809917355371,
+        0.7245508982035926,
+        0.6725490196078432
+      ],
+      "accent": [
+        0.12550200803212852,
+        0.8645833333333333,
+        0.6235294117647059
+      ],
+      "background": [
+        0.11666666666666681,
+        0.6666666666666666,
+        0.9411764705882353
+      ],
+      "backgroundAccent": [
+        0.9733333333333335,
+        0.5813953488372098,
+        0.915686274509804
+      ],
+      "shapes": [
+        0.9577114427860697,
+        0.7204301075268815,
+        0.8176470588235294
+      ]
+    },
+    "background": {
+      "layout": "floating",
+      "shape": "circle",
+      "symmetry": "none",
+      "count": 64,
+      "fixedOrientation": true,
+      "orientation": 0,
+      "roundness": 0.18,
+      "grid": {
+        "columns": 16,
+        "rows": 9,
+        "spacing": [
+          74,
+          74
+        ]
+      },
+      "size": [
+        7,
+        12
+      ],
+      "speed": [
+        0,
+        0
+      ],
+      "wobble": 8,
+      "rotationSpeed": 0.04,
+      "opacity": 0.82
+    }
+  },
+  "audio": {
+    "preset": "wiiu",
+    "bundled": false
+  }
+}
