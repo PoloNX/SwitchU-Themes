@@ -1,0 +1,73 @@
+{
+  "id": "sakura-dark",
+  "name": "Sakura Dark",
+  "author": "Claude",
+  "version": "1.0.0",
+  "preview": {
+    "screenshots": [
+      "media/screenshots/00.png"
+    ]
+  },
+  "theme": {
+    "mode": "dark",
+    "colors": {
+      "cursor": [
+        0.9460784313725491,
+        0.8360655737704921,
+        0.7607843137254902
+      ],
+      "accent": [
+        0.12550200803212852,
+        0.8645833333333333,
+        0.6235294117647059
+      ],
+      "background": [
+        0.9166666666666666,
+        0.13157894736842102,
+        0.14901960784313728
+      ],
+      "backgroundAccent": [
+        0.9222222222222222,
+        0.14018691588785048,
+        0.20980392156862746
+      ],
+      "shapes": [
+        0.9375,
+        0.24489795918367346,
+        0.3843137254901961
+      ]
+    },
+    "background": {
+      "layout": "floating",
+      "shape": "circle",
+      "symmetry": "none",
+      "count": 64,
+      "fixedOrientation": true,
+      "orientation": 0,
+      "roundness": 0.18,
+      "grid": {
+        "columns": 16,
+        "rows": 9,
+        "spacing": [
+          74,
+          74
+        ]
+      },
+      "size": [
+        7,
+        12
+      ],
+      "speed": [
+        0,
+        0
+      ],
+      "wobble": 8,
+      "rotationSpeed": 0.04,
+      "opacity": 0.82
+    }
+  },
+  "audio": {
+    "preset": "wiiu",
+    "bundled": false
+  }
+}
